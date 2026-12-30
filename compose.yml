@@ -20,7 +20,7 @@ services:
       - ./data:/var/lib/ntfy
     ports:
       - "127.0.0.1:8090:80"
-      - "192.68.10.11:8090:80"
+      - "192.168.10.11:8090:80"
     security_opt:
       - no-new-privileges:true
     healthcheck:
